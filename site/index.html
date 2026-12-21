@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technology and Finance Glossary</title>
+<meta name="description" content="Plain definitions of technology and finance words, each with an example.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="screen">
+  <header class="top">
+    <div class="top-inner">
+      <p class="site-name"><a href="#">Technology and Finance Glossary</a></p>
+      <form id="search-form" role="search">
+        <label for="search">Look up a word</label>
+        <input id="search" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+      </form>
+    </div>
+  </header>
+  <div class="body">
+    <nav id="letters" aria-label="Browse by letter"></nav>
+    <main id="main">
+      <p id="status" role="status"></p>
+      <div id="view"><p class="loading">The glossary is loading. If this message stays, reload the page.</p></div>
+      <noscript><p>This glossary needs JavaScript. Please turn it on in your browser and reload the page.</p></noscript>
+    </main>
+  </div>
+  <footer>
+    <button type="button" id="print">Print the whole glossary</button>
+  </footer>
+</div>
+<div id="paper"></div>
+</body>
+</html>
