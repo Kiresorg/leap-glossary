@@ -445,6 +445,9 @@ Each entry follows this pattern. The README explains how to change them.
 **code-first:** describes creating an API by writing the program first, and then producing the description of the API from it. Compare *contract-first*.  
 *Example:* A programmer writes a program that returns library books, and a tool then generates its documentation.
 
+**collection (Postman):** in Postman (a program for sending requests to APIs), a saved group of requests. The requests can be put in order, sorted into folders and shared with other people.  
+*Example:* A tester saves ten requests to a weather service in one collection. A teammate opens the collection and can send all ten without typing them again.
+
 **commission:** a fee paid to a broker for carrying out a purchase or sale.  
 *Example:* A broker charges a commission of $5 on each trade. Buying $100 of shares costs $105.
 
