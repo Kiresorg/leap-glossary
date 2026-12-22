@@ -74,6 +74,9 @@ Each entry follows this pattern. The README explains how to change them.
 **Agile:** a way of managing projects in which work is done in short cycles. The results are reviewed after each cycle and the plan is adjusted, as opposed to planning everything at the start and then following that plan to the end.  
 *Example:* A group designing a park opens one path first, watches how people use it, and then decides what to build next.
 
+**AI assistant:** a program that uses artificial intelligence to answer questions and do tasks that a person describes in everyday language. Its answers can be wrong, so a person has to check them.  
+*Example:* A cook asks an AI assistant to change a recipe for four people into one for ten, then checks the amounts before shopping.
+
 **alarm (CloudWatch):** in Amazon Web Services, a rule that watches one measurement and signals when it goes past a set limit.  
 *Example:* An alarm sends an email when a server has been more than 90% busy for five minutes.
 
@@ -447,6 +450,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **collection (Postman):** in Postman (a program for sending requests to APIs), a saved group of requests. The requests can be put in order, sorted into folders and shared with other people.  
 *Example:* A tester saves ten requests to a weather service in one collection. A teammate opens the collection and can send all ten without typing them again.
+
+**column (database):** one kind of information in a database table, kept for every row. Each column has a name.  
+*Example:* In a table of library members, the column `phone` holds each member's phone number.
 
 **column store:** a database that keeps all the values from one column together, instead of keeping each row together. This makes it quick to read a few columns from a very large number of rows.  
 *Example:* A chain of stores adds up ten years of sales. The database reads only the "amount" column and skips the customer names and addresses.
@@ -1166,6 +1172,9 @@ Each entry follows this pattern. The README explains how to change them.
 **Jira:** a program made by Atlassian that teams use to keep track of their tasks and problems.  
 *Example:* A team lists everything it has to do in Jira and marks each item when it is finished.
 
+**join (SQL):** in SQL (the language used to work with databases), a way to get information from two or more tables at once, by matching rows that share a value.  
+*Example:* The `Loans` table holds only member numbers. Joining it to the `Members` table shows the name of the person who has each book.
+
 **journey map:** a drawing of a person's whole experience of reaching a goal, step by step, including what they do and how they feel.  
 *Example:* For a trip to the doctor, it shows booking online (easy), waiting (bored) and paying (confused).
 
@@ -1639,6 +1648,10 @@ Each entry follows this pattern. The README explains how to change them.
 **promise (JavaScript):** an object that stands for a result that is not ready yet. Later it will hold either the result or an error.  
 *Example:* A program asks for a photo and immediately gets a promise. A second later, the promise holds the photo.
 
+**prompt:** the question or instructions that a person gives to an AI assistant.  
+*Example:* "Summarize this letter in three sentences" is a prompt.  
+*Other meaning:* On a command line, the prompt is the text or symbol that shows the computer is ready for a command.
+
 **protocol:** an agreed set of rules that computers follow so that they can exchange data.  
 *Example:* Web browsers and web servers both follow the HTTP protocol, so any browser can talk to any server.
 
@@ -1890,6 +1903,9 @@ Each entry follows this pattern. The README explains how to change them.
 **router (network):** a device that passes data between networks, such as between a home network and the internet.  
 *Example:* A family's phones and laptops all reach the internet through one router.
 
+**row (database):** one entry in a database table, holding the information about one thing. It is also called a record.  
+*Example:* In a table of library members, each row holds one member's number, name and phone number.
+
 **ROW_NUMBER:** in SQL (the language used to work with databases), a function that gives each row in a group a different number, starting from 1.  
 *Example:* Each customer's orders are numbered from newest to oldest. Keeping only number 1 gives each customer's latest order.
 
@@ -2096,6 +2112,10 @@ Each entry follows this pattern. The README explains how to change them.
 **stack trace:** a list, shown when a program fails, of the functions that were running at that moment and which one called which.  
 *Example:* The top line reads "Error in `roundUp`, line 12", and the next reads "called from `addTax`, line 40".
 
+**staging (environment):** a setup of a system that is as close as possible to the one real users have. A new version is checked there last, before it is released.  
+*Example:* A store tries its new checkout page in staging on Monday. It works, so customers get it on Tuesday.  
+*Other meaning:* In Git, staging a file means marking it to be included in the next commit.
+
 **staging table:** a database table where newly arrived data is put first, exactly as it came, so that it can be checked before it is used.  
 *Example:* A supplier's price list is loaded into a staging table. Two rows with no price are removed before the real prices are updated.  
 *Other meaning:* In Git, "staging" means marking changes to be included in the next commit.
@@ -2197,6 +2217,9 @@ Each entry follows this pattern. The README explains how to change them.
 **T+1:** shorthand for "one business day after the trade date". It says when a trade must be settled. In the US, it applies to most securities, including stocks, bonds and exchange-traded funds.  
 *Example:* A share bought on a Thursday settles on Friday. A share bought on a Friday settles on Monday, if Monday is not a holiday.
 
+**table (database):** a set of related information in a database, arranged in rows and columns. Each table usually holds one kind of thing.  
+*Example:* A library's database has one table for members and another for books.
+
 **tag (AWS):** a label that a customer attaches to something in Amazon Web Services, to help find it or see what it costs.  
 *Example:* Everything for one project has the tag `Project: Museum`, so its cost can be added up.  
 *Other meaning:* In HTML, a tag is a marker such as `<p>` that shows where a part of the page starts or ends.
@@ -2238,6 +2261,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **test charter:** a short statement of what an exploratory testing session will look into.  
 *Example:* "Spend 45 minutes trying to break the checkout page with unusual addresses."
+
+**test coverage:** how much of what should be tested is tested by a set of tests. It is often given as a percentage.  
+*Example:* A website has 10 requirements, and the tests check 8 of them. The test coverage is 80%.
 
 **test data:** the information used to carry out tests.  
 *Example:* To test a birthday email, a tester needs one customer whose birthday is today and one whose birthday is not.
@@ -2475,6 +2501,11 @@ Each entry follows this pattern. The README explains how to change them.
 
 **WSDL (Web Services Description Language):** a format for describing a SOAP web service: what it can do, what messages it accepts and where to send them.  
 *Example:* A programmer reads an airline's WSDL file to find out how to ask for a fare.
+
+## X
+
+**XML:** a text format for storing and exchanging data, in which each piece of data sits between named tags. It stands for "Extensible Markup Language".  
+*Example:* `<recipe><title>Soup</title><minutes>20</minutes></recipe>`
 
 ## Y
 

@@ -48,7 +48,7 @@ PLAIN_PHRASES = [
     "packages the result", "owner's permission", "Exchange Commission",
     "written script", "Interface segregation", "Dependency inversion",
     "shares them", "shares documents", "share the", "and share",
-    "the share that",
+    "the share that", "rows that share", "question or instructions",
 ]
 
 # Entries with a meaning in parentheses, such as "bucket (storage)", are not
