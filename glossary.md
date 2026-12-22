@@ -1549,8 +1549,8 @@ Each entry follows this pattern. The README explains how to change them.
 **Postgres (PostgreSQL):** a free, open-source program for creating and running databases that store data in linked tables.  
 *Example:* A bike shop keeps its customers and repairs in a Postgres database.
 
-**Postman:** a program for sending requests to an API by hand and looking at the answers.  
-*Example:* A tester uses Postman to ask a weather service for the forecast, and checks that the answer is right.
+**Postman:** a program for sending requests to an API by hand and looking at the responses.  
+*Example:* A tester uses Postman to ask a weather service for the forecast, and checks that the response is right.
 
 **PowerShell:** a program from Microsoft, included with Windows, for controlling a computer by typing commands.  
 *Example:* In PowerShell, `Get-ChildItem` lists the files in a folder.
