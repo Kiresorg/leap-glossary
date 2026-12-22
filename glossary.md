@@ -1925,6 +1925,9 @@ Each entry follows this pattern. The README explains how to change them.
 **scope pressure:** repeated requests to add more to a project than was agreed.  
 *Example:* Halfway through a kitchen remodel, the owner asks, "Could you do the bathroom as well?"
 
+**screen reader:** a program that reads aloud what is on a screen, so that a person who cannot see it can use the computer. The person moves around with the keyboard.  
+*Example:* On a sign-up form, the screen reader says "Email, edit box", and the person types an address.
+
 **screen specification:** a document that describes one screen in full: what it shows, what each part does and what happens when something goes wrong.  
 *Example:* "If the card is declined, show a message beside the card number and keep everything else the person typed."
 
