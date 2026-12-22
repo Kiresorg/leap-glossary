@@ -569,6 +569,10 @@ Each entry follows this pattern. The README explains how to change them.
 **CTE (Common Table Expression):** in SQL (the language used to work with databases), a named step at the start of a query, whose result the rest of the query can use. It is written with the word `WITH`.  
 *Example:* The first step finds all overdue books and is named `overdue`. The next step counts the rows in `overdue`.
 
+**curl:** a tool, used by typing commands, that sends a request to a web address and shows the response.  
+*Example:* A person types `curl https://example.com` in a terminal. The HTML code of that web page appears in the terminal.  
+*Other meaning:* In everyday English, a curl is something with a curved or spiral shape, such as a curl of hair.
+
 **currency:** the money used in a country or group of countries.  
 *Example:* The US dollar and the euro are currencies.
 
@@ -819,6 +823,10 @@ Each entry follows this pattern. The README explains how to change them.
 
 **event-driven architecture:** a design in which the parts of a system communicate by announcing that things have happened, as opposed to giving each other direct instructions.  
 *Example:* A shop's website announces "order placed". The warehouse and the billing system each react, and the website does not need to know about either one.
+
+**exception:** a problem that comes up while a program is running and interrupts its normal steps. The program can be written to notice the problem and respond to it.  
+*Example:* A program is downloading a photo when the internet connection drops. This causes an exception, and the program shows a "Try again" button instead of stopping.  
+*Other meaning:* In everyday English, an exception is a person or thing that does not follow the usual rule.
 
 **exception handling:** writing code that says what a program should do when something goes wrong while it is running.  
 *Example:* A program tries to open a file. If the file is missing, it shows a message and keeps running.
@@ -1339,6 +1347,13 @@ Each entry follows this pattern. The README explains how to change them.
 
 **mock server:** a stand-in for a real server that returns prepared example answers, so that work can go on before the real one exists.  
 *Example:* Asked for the weather in any city, a mock server always answers "20 degrees, sunny".
+
+**module (NestJS):** in the NestJS framework, a class that groups the parts of a program that belong together, so that the framework knows how the program is organized.  
+*Example:* The `BooksModule` of a library's program groups the code that receives requests about books with the code that looks them up.
+
+**module (Node.js):** in Node.js, a file of code that can make chosen parts of itself available to other files.  
+*Example:* The file `tax.js` holds the code that works out sales tax. The files for the shopping cart and the receipt both use it.  
+*Other meaning:* More generally, a module is one part of a larger system, such as the "Receiving" section of a warehouse program.
 
 **monolith:** a program that contains all the parts of a system in one unit, which is changed and released as a whole. Compare *microservice*.  
 *Example:* An online store's product list, payments and delivery are all in one program. A change to any of them means releasing all of it.
