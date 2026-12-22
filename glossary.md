@@ -448,6 +448,9 @@ Each entry follows this pattern. The README explains how to change them.
 **collection (Postman):** in Postman (a program for sending requests to APIs), a saved group of requests. The requests can be put in order, sorted into folders and shared with other people.  
 *Example:* A tester saves ten requests to a weather service in one collection. A teammate opens the collection and can send all ten without typing them again.
 
+**column store:** a database that keeps all the values from one column together, instead of keeping each row together. This makes it quick to read a few columns from a very large number of rows.  
+*Example:* A chain of stores adds up ten years of sales. The database reads only the "amount" column and skips the customer names and addresses.
+
 **commission:** a fee paid to a broker for carrying out a purchase or sale.  
 *Example:* A broker charges a commission of $5 on each trade. Buying $100 of shares costs $105.
 
@@ -717,6 +720,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **Dockerfile:** a text file of instructions that tells Docker how to build a container image, step by step.  
 *Example:* A Dockerfile says: start with Python, copy in these files, and run `app.py`.
+
+**document database:** a database that stores each record as one document, usually written in a format such as JSON, instead of as rows in linked tables. Two documents do not need to have the same fields.  
+*Example:* A library keeps one document for each member. It holds the member's name and a list of every book they have borrowed.
 
 **domain (business):** the area of activity that a system is about, with its own words and rules.  
 *Example:* The domain of a hospital system includes patients, appointments and prescriptions.  
