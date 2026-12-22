@@ -615,6 +615,9 @@ Each entry follows this pattern. The README explains how to change them.
 **data flow diagram (DFD):** a drawing that shows where information comes from, what is done with it, where it is stored and where it goes.  
 *Example:* For a library, it shows a reader sending a loan request, a process called "Lend book", and a store called "Loans".
 
+**data interchange format:** an agreed way of writing data down, so that one program can send it and another can read it. The two programs can be written in different languages. JSON and XML are examples.  
+*Example:* A weather service sends its forecast as JSON. A phone app and a website both read it, although each is written in a different language.
+
 **data quality dimensions:** the different ways in which data can be good or bad. Common ones are completeness, uniqueness, validity, accuracy, consistency and timeliness.  
 *Example:* In a customer list, a missing phone number is a completeness problem. The same customer listed twice is a uniqueness problem.
 
@@ -2056,7 +2059,7 @@ Each entry follows this pattern. The README explains how to change them.
 **Snowflake:** a cloud product for storing large amounts of data and studying it.  
 *Example:* A chain of stores keeps ten years of sales in Snowflake and runs its yearly reports there.
 
-**SOAP (Simple Object Access Protocol):** a set of rules for exchanging messages between programs, using a structured text format called XML. It is older than REST, and many large companies still use it.  
+**SOAP (Simple Object Access Protocol):** a set of rules for exchanging messages between programs. The messages are written in XML (a text format in which each piece of data sits between named tags). Many large companies still use SOAP in their older systems.  
 *Example:* A travel agency's system sends a SOAP message to an airline's system to ask for a fare.
 
 **software quality:** how well a program does what it should, including whether it is correct, reliable, secure, easy to use and easy to change.  
