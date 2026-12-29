@@ -348,7 +348,7 @@ Each entry follows this pattern. The README explains how to change them.
 **cancel request:** an instruction from a client to stop an order before it is carried out. It succeeds only if the order has not been filled first.  
 *Example:* A client asks to cancel an order at 10:05, but it was filled at 10:04. It is too late to cancel.
 
-**CANCELLED:** the order status that means the client stopped the order before it was filled. Nothing was bought or sold.  
+**CANCELLED:** the order status that means the order was stopped after it was accepted and before it was filled, by the client or by the platform. Nothing was bought or sold.  
 *Example:* A client's order to buy at $50 has been waiting all morning. They change their mind, and the order becomes CANCELLED.
 
 **candidate architecture:** a first proposal for how a system will be designed, made early, when much is still unknown. It is expected to change.  
