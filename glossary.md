@@ -1585,6 +1585,10 @@ Each entry follows this pattern. The README explains how to change them.
 **polymorphism:** in object-oriented programming, being able to use different types of object in the same way, with each one responding in its own way.  
 *Example:* A program tells every animal to `speak()`. The dog barks and the cat meows.
 
+**port:** a number that identifies one program on a computer, so that data arriving over a network reaches the right one.  
+*Example:* One computer runs a website and an email program. Data sent to port 443 goes to the website, and data sent to port 25 goes to the email program.  
+*Other meaning:* In hardware, a port is a socket on a computer where a cable or device is plugged in.
+
 **portfolio service:** a program that works out what a client owns and what it is worth now.  
 *Example:* A client holds 10 shares. The program looks up the current price of $22 and reports a value of $220.
 
