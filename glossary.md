@@ -996,6 +996,9 @@ Each entry follows this pattern. The README explains how to change them.
 **GuardDuty:** an Amazon Web Services product that watches an account for signs of an attack and sends a warning.  
 *Example:* GuardDuty warns that someone is signing in from a country where the company has no staff.
 
+**guardrail measure:** a number a team watches to make sure that improving one thing doesn't make something else worse.  
+*Example:* A call center wants shorter calls. Its guardrail measure is how many people have to call back a second time.
+
 ## H
 
 **handoff (process):** a point where work passes from one person, team or system to another.  
@@ -1701,6 +1704,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **quarantine (data):** setting bad data aside, with a note of what is wrong, so that the rest can be used.  
 *Example:* Three of 1,000 rows have no date. They are put in a separate file, and the other 997 are loaded.
+
+**query (SQL):** a request to a database, written in SQL (the language used with many databases). It usually asks for information, and the database sends back the rows that match.  
+*Example:* A librarian runs a query that lists every book due back this week.
 
 **query string:** the part of a web address after the question mark. It carries extra information for the server.  
 *Example:* In `example.com/books?author=austen`, the query string is `author=austen`.
