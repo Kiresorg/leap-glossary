@@ -1064,6 +1064,9 @@ Each entry follows this pattern. The README explains how to change them.
 **idempotent:** describes an action that has the same result whether it is done once or many times.  
 *Example:* Pressing an elevator's call button five times has the same result as pressing it once.
 
+**identity provider (IdP):** a service that checks who a person is, and then confirms it to other websites and programs, so that they do not each need their own password for that person.  
+*Example:* A person signs in to a recipe website using their email account. The email company checks their password and tells the recipe website who they are. The email company is the identity provider.
+
 **image (container):** the saved package from which containers are started. It holds a program and everything it needs. One image can be used to start many containers.  
 *Example:* A team makes one image of its program and starts three containers from it.
 
@@ -1857,6 +1860,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **return (function):** to finish a function and hand its result back to the code that called it.  
 *Example:* `add(2, 3)` returns 5.
+
+**return (investing):** the money made or lost on an investment over a period of time. It is often given as a percentage of the amount invested.  
+*Example:* A person invests $200. A year later, the investment is worth $210. The return is $10, or 5%.
 
 **RICE scoring:** a way to compare ideas by giving each one a score. The score is Reach (how many people) times Impact (how much it helps each one) times Confidence (how sure you are), divided by Effort (how much work it takes).  
 *Example:* An idea that reaches 1,000 people, with impact 2, confidence 80% and effort 4, scores 400.
