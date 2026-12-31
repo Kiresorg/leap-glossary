@@ -630,6 +630,9 @@ Each entry follows this pattern. The README explains how to change them.
 **data warehouse:** a large database that gathers data from several sources and keeps it for reporting and study.  
 *Example:* A chain of stores sends every branch's sales to one data warehouse, where the managers compare five years of results.
 
+**database:** an organized collection of related information, kept on a computer so that people and programs can search it, add to it and change it.  
+*Example:* A library keeps its members, books and loans in a database, so a librarian can quickly find out who has a book.
+
 **dataset (mainframe):** on a mainframe (a large central computer), the name for a file.  
 *Example:* A dataset named `PAYROLL.MASTER` holds one record for each employee.  
 *Other meaning:* More generally, a data set is any collection of related data, such as the grades of one class of students.
@@ -1673,8 +1676,14 @@ Each entry follows this pattern. The README explains how to change them.
 **publish after commit:** a rule that a program first saves a change in its database, and only then announces it to other programs. That way nothing is announced that did not happen.  
 *Example:* A shop saves an order and then tells the warehouse. If the saving fails, the warehouse hears nothing.
 
+**pull (Git):** to bring the latest changes from a team's shared copy of a project to the copy on your own computer, and combine them with your work.  
+*Example:* Before starting work each morning, a writer pulls the changes that the editor made the night before.
+
 **pull request (PR):** a request to add your changes to the main version of a project, so that other people can review them first.  
 *Example:* A programmer opens a pull request with a fix. A teammate reads it and approves it, and it is merged.
+
+**push (Git):** to send the changes you have committed (saved with a short message) on your own computer to a team's shared copy of a project.  
+*Example:* A writer finishes a chapter, commits it and pushes it, and the editor can then see it.
 
 **Python:** a widely used programming language, first released in 1991, that is known for being easy to read.  
 *Example:* `print("Hello")` is a complete Python program.
@@ -1812,6 +1821,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **release strategy:** the plan for how a new version of a program will reach its users: all at once, or little by little.  
 *Example:* A new version goes to 5% of users first. If there are no problems after a day, everyone gets it.
+
+**remote (Git):** a copy of a project that is kept somewhere else, usually on a website, and that a team uses to share its changes.  
+*Example:* Three writers each have a copy of a book on their laptops. The remote is the copy on a website, where they all send their changes.
 
 **repository (Git):** a project's files together with the full history of their changes, kept by Git. It is often shortened to "repo".  
 *Example:* A cookbook's repository holds every chapter and every past version of each one.
@@ -1962,7 +1974,7 @@ Each entry follows this pattern. The README explains how to change them.
 **Scrum:** a popular way of doing Agile project management. A small team works in short, fixed periods called sprints, with set roles and regular meetings.  
 *Example:* A team plans on Monday, meets for 15 minutes each day, and shows its finished work two weeks later.
 
-**SDLC (Software Development Life Cycle):** the stages that software goes through, from the first idea to being used and maintained. A common version is: plan, analyze, design, build, test, release and maintain.  
+**SDLC (Software Development Life Cycle):** the stages that software goes through, from the first idea to being used and improved. A common version has seven: discovery, requirements and analysis, design, build, test, release and deploy, and operate and improve.  
 *Example:* An app idea is studied, designed, built, tested and released, and is then kept up to date for years.
 
 **SEC:** the Securities and Exchange Commission, the US government agency that oversees the investment markets and protects investors.  
@@ -2124,6 +2136,9 @@ Each entry follows this pattern. The README explains how to change them.
 **staging (environment):** a setup of a system that is as close as possible to the one real users have. A new version is checked there last, before it is released.  
 *Example:* A store tries its new checkout page in staging on Monday. It works, so customers get it on Tuesday.  
 *Other meaning:* In Git, staging a file means marking it to be included in the next commit.
+
+**staging area (Git):** the place where Git lists the changes that will go into your next commit (a saved set of changes). You choose which changes to put there.  
+*Example:* A writer has changed two chapters but finished only one. The writer adds the finished chapter to the staging area, and commits only that one.
 
 **staging table:** a database table where newly arrived data is put first, exactly as it came, so that it can be checked before it is used.  
 *Example:* A supplier's price list is loaded into a staging table. Two rows with no price are removed before the real prices are updated.  

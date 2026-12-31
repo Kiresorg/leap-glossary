@@ -47,7 +47,7 @@ PLAIN_PHRASES = [
     "package that holds", "packages that hold", "saved package",
     "packages the result", "owner's permission", "Exchange Commission",
     "written script", "Interface segregation", "Dependency inversion",
-    "shares them", "shares documents", "share the", "and share",
+    "shares them", "shares documents", "share the", "and share", "to share its",
     "the share that", "rows that share", "question or instructions",
 ]
 
