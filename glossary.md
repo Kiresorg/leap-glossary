@@ -1984,6 +1984,9 @@ Each entry follows this pattern. The README explains how to change them.
 **Scrum:** a popular way of doing Agile project management. A small team works in short, fixed periods called sprints, with set roles and regular meetings.  
 *Example:* A team plans on Monday, meets for 15 minutes each day, and shows its finished work two weeks later.
 
+**Scrum Master:** the person who helps a Scrum team work well together, by running its meetings and clearing away whatever is slowing it down.  
+*Example:* Two people on a team can't start because they're waiting for a password. The Scrum Master finds out who can give it to them.
+
 **SDLC (Software Development Life Cycle):** the stages that software goes through, from the first idea to being used and improved. A common version has seven: discovery, requirements and analysis, design, build, test, release and deploy, and operate and improve.  
 *Example:* An app idea is studied, designed, built, tested and released, and is then kept up to date for years.
 
@@ -2090,6 +2093,9 @@ Each entry follows this pattern. The README explains how to change them.
 **SOAP (Simple Object Access Protocol):** a set of rules for exchanging messages between programs. The messages are written in XML (a text format in which each piece of data sits between named tags). Many large companies still use SOAP in their older systems.  
 *Example:* A travel agency's system sends a SOAP message to an airline's system to ask for a fare.
 
+**software engineer:** a person who designs, builds and looks after computer programs, and makes sure that they keep working for the people who use them.  
+*Example:* A software engineer builds the page where patients book an appointment, and fixes it when a booking goes missing.
+
 **software quality:** how well a program does what it should, including whether it is correct, reliable, secure, easy to use and easy to change.  
 *Example:* An app that gives right answers but crashes every day does not have good software quality.
 
@@ -2121,6 +2127,12 @@ Each entry follows this pattern. The README explains how to change them.
 **sprint:** a short, fixed period, often two weeks, in which a team completes a chosen amount of work.  
 *Example:* A team chooses five tasks on Monday and finishes them by the Friday of the following week.  
 *Other meaning:* In sport, a sprint is a short race run at full speed.
+
+**sprint goal:** one sentence that says what a team wants to achieve in a sprint, and why it matters.  
+*Example:* "Members can renew a book on their phones, so that fewer of them pay late fees."
+
+**sprint planning:** a meeting at the start of a sprint where a team agrees what it wants to achieve and chooses the work to do.  
+*Example:* On Monday morning, a team agrees to fix the search page this week, and picks the four tasks that it will take.
 
 **sprint review:** a meeting at the end of a sprint where the team shows what it has finished and asks for comments.  
 *Example:* The team shows a new search page to three customers, who ask for larger text.
