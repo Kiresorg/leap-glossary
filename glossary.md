@@ -274,6 +274,9 @@ Each entry follows this pattern. The README explains how to change them.
 **BPMN (Business Process Model and Notation):** a standard set of symbols for drawing how work gets done, so that business and technical people can read the same drawing.  
 *Example:* In BPMN, a circle marks the start or end of a process, a rounded rectangle is a task, and a diamond is a point where the path divides.
 
+**branch (program):** one of two or more possible sets of instructions in a program. The computer carries out only one of them, depending on a condition.  
+*Example:* A food ordering program asks, "Pickup or delivery?" One branch shows the restaurant's address. The other asks for the customer's address.
+
 **branch protection:** a setting that stops people from changing the main version of a project directly. Changes must first meet set conditions, such as being approved by another person.  
 *Example:* A writer tries to save straight to the main copy and is refused. The change has to be reviewed first.
 
@@ -545,8 +548,8 @@ Each entry follows this pattern. The README explains how to change them.
 **control environment:** all the controls that a business has in place, together with how seriously its people take them.  
 *Example:* A company requires two signatures on large payments, checks its accounts every day and trains its staff to report errors.
 
-**control (program flow):** which instruction the computer is carrying out at a given moment. When control passes to another part of a program, the computer starts carrying out that part's instructions.  
-*Example:* A program calls a function. Control passes to the function, and comes back when the function is finished.
+**control (program flow):** the instructions in a program that determine which branch to run.  
+*Example:* "If the customer chose delivery, ask for their address. If not, show the restaurant's address."
 
 **controller:** the part of a program that receives each request, passes it to the part that does the work, and sends back the result.  
 *Example:* A request comes in to show book 42. The controller asks another part of the program for the book, and then sends the reply.
