@@ -2200,7 +2200,7 @@ Each entry follows this pattern. The README explains how to change them.
 *Example:* A price from 20 minutes ago may be stale, because the current price could be different.
 
 **stand-up:** a short daily meeting in which each member of a team says what they did, what they will do next and whether anything is in their way.  
-*Example:* "Yesterday I finished the form. Today I will test it. I am waiting for the new logo."
+*Example:* "Yesterday I finished the registration form. Today I will test it. I am waiting for the new logo."
 
 **state:** the information that describes how something is at a given moment. Compare *behavior*.  
 *Example:* A lamp's state is "on" or "off".
