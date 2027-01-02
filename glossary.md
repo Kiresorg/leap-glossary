@@ -1816,7 +1816,7 @@ Each entry follows this pattern. The README explains how to change them.
 **reference API:** a complete, working example of an API that people can learn from and test against.  
 *Example:* New programmers send practice requests to a reference API before they build their own.
 
-**refinement (backlog):** a regular meeting where a team goes through upcoming work to make it clearer, divide up anything too large and estimate its size.  
+**refinement (backlog):** a regular meeting where a team goes through upcoming work to make it clearer, divide up anything too large and estimate its size. Also called *backlog grooming* or *story time*.  
 *Example:* "Improve the menu" becomes three smaller tasks, each with a size.
 
 **refresh token:** a piece of data that a program can exchange for a new access token when the old one runs out, so that the person does not have to sign in again.  
