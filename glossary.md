@@ -794,7 +794,7 @@ Each entry follows this pattern. The README explains how to change them.
 *Example:* For a library, the entities could be Member, Book and Loan.
 
 **entrance (program):** the point where a program, or one part of it, starts.  
-*Example:* A recipe's entrance is step 1. Many programs begin at a function named `main`.
+*Example:* A recipe's entrance is step 1.
 
 **entry and exit criteria:** the conditions that must be met before a stage of work can start (entry), and before it counts as finished (exit).  
 *Example:* Entry: "All test accounts have been set up." Exit: "Every test has been run, and no serious problems are left."
@@ -1160,7 +1160,7 @@ Each entry follows this pattern. The README explains how to change them.
 
 ## J
 
-**Java:** an object-oriented programming language, released in 1995, that can run on most kinds of computer.  
+**Java:** a programming language, released in 1995, that can run on most kinds of computer.  
 *Example:* The same Java program can run on a Windows laptop and a Linux server.
 
 **Java Virtual Machine (JVM):** the program that runs Java programs. It converts Java bytecode (the code the Java compiler produces) into instructions for the computer it is on.  
@@ -2219,7 +2219,7 @@ Each entry follows this pattern. The README explains how to change them.
 **subnet:** a smaller section of a network, with its own range of addresses.  
 *Example:* An office puts its visitors' Wi-Fi in one subnet and its own computers in another.
 
-**subprogram:** a set of instructions within a larger program that performs one task and can be used whenever it is needed. Functions and methods are kinds of subprogram.  
+**subprogram:** a set of instructions within a larger program that performs one task and can be used whenever it is needed.  
 *Example:* A program that prints 100 invoices uses the same subprogram each time to work out the tax.
 
 **subquery:** a database question placed inside another one. The outer question uses its answer.  
