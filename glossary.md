@@ -973,7 +973,7 @@ Each entry follows this pattern. The README explains how to change them.
 *Example:* Work for version 3 is gathered on a branch named `develop`, while customers still get version 2 from `main`.
 
 **GitHub:** a website, owned by Microsoft, where people store projects that use Git, review each other's changes and keep track of tasks.  
-*Example:* A programmer puts a project on GitHub, and a stranger in another country suggests a fix.
+*Example:* A programmer puts a project on GitHub, and another of the team's programmers across the country suggests a fix.
 
 **GitHub Actions:** a part of GitHub that runs tasks automatically when something happens in a project.  
 *Example:* Each time someone sends in a change, GitHub Actions runs the tests.
