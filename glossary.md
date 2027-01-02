@@ -427,6 +427,9 @@ Each entry follows this pattern. The README explains how to change them.
 **client (computer):** a computer or program that asks another one, called a server, for information or a service.  
 *Example:* A web browser is a client. It asks a server for a page, and the server sends it.
 
+**client segment:** a group of clients who have something in common, such as their age or how often they buy.  
+*Example:* A gym compares two client segments: people who come before work, and people who come on weekends.
+
 **clone (Git):** to copy a whole project, including its history of changes, from one place to another, usually from a website to your own computer.  
 *Example:* A new team member clones the project and has all its files and past versions on their laptop.
 
@@ -571,6 +574,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **CPU core:** one of the separate processing units inside a CPU. Each core can carry out its own instructions, so a CPU with several cores can do several things at the same instant.  
 *Example:* On a computer with four cores, one core could play music while another checks for viruses.
+
+**credentials:** the details a person uses to prove who they are when they sign in, such as a user name and password.  
+*Example:* Someone finds a password written on a sticky note. The owner's credentials are no longer secret.
 
 **CRUD:** the four basic things that can be done with stored data: create, read, update and delete.  
 *Example:* In a contacts app, a person can add a contact, look one up, change a phone number and remove a contact.
@@ -937,6 +943,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **flowchart:** a drawing that shows the steps of a process as shapes joined by arrows, including the points where a decision is made.  
 *Example:* A diamond that says "Is it raining?" has two arrows. "Yes" goes to "Take an umbrella" and "No" goes to "Go outside".
+
+**foreign exchange (FX):** swapping one country's money for another's.  
+*Example:* A traveler swaps $100 for euros before a trip to Spain.
 
 **foreign key:** a column in one database table that holds the primary key (the unique identifier) of a row in another table. It links the two rows.  
 *Example:* Each row in a `Loans` table has a `member_id`, which points to one row in the `Members` table.
@@ -2038,6 +2047,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **service (software):** a program that does a particular job for other programs, which send it requests.  
 *Example:* A shop's website asks a payment service to charge a card.
+
+**session (website):** the period between signing in to a website and being signed out of it.  
+*Example:* A person leaves a banking site open and goes to lunch. The site ends the session, and they have to sign in again.
 
 **set (data structure):** a collection of data items in which no item appears twice.  
 *Example:* Adding "red", "blue" and "red" to a set leaves only "red" and "blue".
