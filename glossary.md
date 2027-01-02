@@ -1187,7 +1187,7 @@ Each entry follows this pattern. The README explains how to change them.
 **Java:** a programming language, released in 1995, that can run on most kinds of computer.  
 *Example:* The same Java program can run on a Windows laptop and a Linux server.
 
-**Java Virtual Machine (JVM):** the program that runs Java programs. It converts Java bytecode (the code the Java compiler produces) into instructions for the computer it is on.  
+**Java Virtual Machine (JVM):** the program that runs Java programs. It converts Java bytecode (the code the Java compiler produces) into instructions for the specific computer it is on.  
 *Example:* A programmer compiles a Java program once. The JVM on each computer then runs it.
 
 **JavaScript:** a programming language used mainly to make web pages respond to the people using them. In spite of its name, it is not related to Java.  
@@ -1455,8 +1455,8 @@ Each entry follows this pattern. The README explains how to change them.
 **noun and verb pass:** a way of starting a design by going through a description and marking the nouns, which may be things to store, and the verbs, which may be actions or relationships.  
 *Example:* "A member borrows a book." The nouns are "member" and "book". The verb is "borrows".
 
-**NULL:** in a database, a marker that means there is no value. It is not the same as zero or an empty piece of text.  
-*Example:* A customer's phone number is NULL because nobody has asked for it.
+**null:** a marker that means a piece of data has no value. The value may be missing, unknown or left out on purpose. Null is not the same as zero or an empty piece of text, which are both values.  
+*Example:* A form asks, "How many children do you have?" Someone who types 0 has given a value. If they skip the question, the value is null.
 
 ## O
 
@@ -1970,7 +1970,7 @@ Each entry follows this pattern. The README explains how to change them.
 **running total:** a total that is updated with each new item in a series.  
 *Example:* Deposits of $10, $20 and $5 give running totals of $10, $30 and $35.
 
-**runtime:** the time when a program is running, as opposed to when it is being written or compiled. The word is also used for the software that a program needs in order to run.  
+**runtime:** the time when a program is running, as opposed to when it is being written or compiled. The word is also used for specialized software that a program needs in order to run on a specific operating system.  
 *Example:* A program tries to divide by zero. The mistake was not noticed when it was written, and appears only at runtime.
 
 ## S
@@ -2236,7 +2236,7 @@ Each entry follows this pattern. The README explains how to change them.
 **story points:** numbers that a team uses to compare the size of its tasks. They measure size and difficulty, not hours.  
 *Example:* A task worth 6 points should be about twice as much work as one worth 3.
 
-**string:** a type of data made up of a series of characters, such as letters, digits and spaces.  
+**string:** a type of data made up of a series of characters, such as letters, digits and spaces. This is also called "alphanumeric" data.  
 *Example:* "Hello" and "221B Baker Street" are strings.
 
 **stub:** a very simple stand-in for part of a system, used so that other parts can be built or tested before the real one is ready.  
