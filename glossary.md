@@ -8,6 +8,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 ## 0-9
 
+**401(k):** in the US, a retirement savings plan offered by an employer. Part of each paycheck goes into it and is invested.  
+*Example:* A person puts 5% of every paycheck into their 401(k).
+
 **24/7:** 24 hours a day, 7 days a week, without closing.  
 *Example:* A crypto market is open 24/7, so a person can trade at 3 a.m. on a Sunday. A stock exchange closes overnight and on weekends.
 
@@ -119,6 +122,9 @@ Each entry follows this pattern. The README explains how to change them.
 **argument:** a value that is given to a function when the function is used. The function's description names the input it expects, which is called a parameter. The argument is the actual value supplied.  
 *Example:* In `add(2, 3)`, the arguments are 2 and 3.  
 *Other meaning:* In everyday English, an argument is a disagreement, or a reason given to support an opinion.
+
+**argument (command line):** a word typed after a command that tells it what to work on.  
+*Example:* In `cat notes.txt`, the argument is `notes.txt`.
 
 **array:** a collection of data items kept in order, where each item can be found by its position.  
 *Example:* An array of days could hold "Monday", "Tuesday" and "Wednesday". In many programming languages the first position is number 0, so item 0 is "Monday".
