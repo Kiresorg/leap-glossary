@@ -938,6 +938,9 @@ Each entry follows this pattern. The README explains how to change them.
 **first failure wins:** a rule for checking a request: the checks are done in a fixed order, and only the first one that fails is reported.  
 *Example:* A form has a missing name and a bad date. The name is checked first, so the person is told only about the name.
 
+**fixture (software):** a ready-made stand-in, such as sample data, that a team uses while the real thing isn't ready.  
+*Example:* A team is building a library website. Until they have the real list of members, they use a file of ten made-up members.
+
 **flag (command line):** an extra word or letter added to a typed command to change what it does. It usually starts with a hyphen. It is also called an *option*.  
 *Example:* `ls` lists files. `ls -l` lists them with more detail, because of the flag `-l`.
 
@@ -1416,6 +1419,9 @@ Each entry follows this pattern. The README explains how to change them.
 
 **NAT Gateway:** in Amazon Web Services, a part of a private network that lets computers inside it reach the internet, while nobody on the internet can start a connection to them.  
 *Example:* A private server downloads an update through the NAT Gateway, but a stranger cannot connect to that server.
+
+**native application:** a program made for one kind of device or operating system, and installed on it. A website, by contrast, opens in a browser.  
+*Example:* A bank's iPhone app is downloaded from the App Store. It won't run on an Android phone.
 
 **NestJS:** a framework for building the back end of web applications in TypeScript.  
 *Example:* A team uses NestJS to build the program that signs people in.
