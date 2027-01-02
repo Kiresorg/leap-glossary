@@ -234,6 +234,9 @@ Each entry follows this pattern. The README explains how to change them.
 **blast radius:** how much would be affected if one thing failed or one password or key were stolen.  
 *Example:* A stolen key that opens one mailbox has a small blast radius. A stolen key that opens every apartment has a large one.
 
+**blocker:** something that stops a person or a team from going on with their work.  
+*Example:* A painter can't start on the kitchen, because the paint hasn't arrived. The missing paint is a blocker.
+
 **blocking:** describes an operation that makes the program stop and wait until the operation has finished. Compare *non-blocking*.  
 *Example:* A person on hold with the phone to their ear, doing nothing else, is in a blocking wait.
 
