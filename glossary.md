@@ -1469,7 +1469,7 @@ Each entry follows this pattern. The README explains how to change them.
 **OpenAPI:** a standard format for describing an API, so that both people and tools can read the description.  
 *Example:* A tool reads an OpenAPI file and produces a web page listing every request the API accepts.
 
-**operating system (OS):** the main program that runs a computer. It controls the equipment and lets other programs run. Windows, macOS and Linux are operating systems.  
+**operating system (OS):** the main program that runs a computer. It controls the equipment and lets other programs be installed and run. Windows, macOS and Linux are operating systems.  
 *Example:* A person double-clicks on a game. The operating system loads it and gives it part of the computer's memory.
 
 **option (command line):** an extra word or letter added to a typed command to change what it does. It is also called a *flag*.  
